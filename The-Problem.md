@@ -20,6 +20,6 @@ containing information about the event.  The protocol is:
 
 Here's a sequence diagram of what's going on:
 
-
+*TODO: put the sequence diagram in ~/Downloads into the S3 bucket*
 
 # Links
