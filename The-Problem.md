@@ -20,6 +20,6 @@ containing information about the event.  The protocol is:
 
 Here's a sequence diagram of what's going on:
 
-[[images/sequence_diagram_original.svg]]
+[[images/sequence_diagram_original.jpg]]
 
 # Links
