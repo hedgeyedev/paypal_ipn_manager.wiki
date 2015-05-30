@@ -1,0 +1,18 @@
+PayPal->PayPal IPN Manager: IPN
+PayPal IPN Manager--> PayPal: 200
+PayPal IPN Manager->IPN Process: new
+IPN Process->Server Ack Process: Acknowledge
+Server Ack Process->PayPal: Acknowledge
+PayPal->PayPal IPN Manager: IPN
+PayPal IPN Manager--> PayPal: 200
+PayPal IPN Manager->IPN Process: new
+Note right of PayPal IPN Manager:batching and launching\nnew processes rapidly
+PayPal->PayPal IPN Manager: IPN
+PayPal IPN Manager--> PayPal: 200
+PayPal IPN Manager->IPN Process: new
+Note right of PayPal IPN Manager:..., lo, PayPal finally\nacknowledges 1st IPN:
+PayPal-->Server Ack Process: Validation
+Server Ack Process-->IPN Process: "VERIFIED"
+IPN Process->App Process: IPN
+App Process->App: IPN
+Note right of App: 1st IPN\nDONE
